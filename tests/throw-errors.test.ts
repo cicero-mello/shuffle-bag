@@ -1,6 +1,5 @@
-import { EmptyBagError } from "../src/errors"
+import { shuffleBagOf, EmptyBagError } from "../dist"
 import { expect, test } from "bun:test"
-import { shuffleBagOf } from "../src"
 
 test("Must throw TypeError when items is not a number", () => {
     try {

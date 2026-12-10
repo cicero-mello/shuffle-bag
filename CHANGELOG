@@ -1,0 +1,16 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [1.0.0] - 2026-12-10
+
+### Added
+
+- All base features (Controlled randomness for drawing items from a list, one at a time, with no repeats until the bag is empty.), plus types RandomIntGenerator, ShuffleBag and Class EmptyBagError.
+- Tests (main, statistical and throwing errors)
+- README.md
+- LICENSE
+- CHANGELOG.md

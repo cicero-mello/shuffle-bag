@@ -1,0 +1,53 @@
+{
+    "name": "shuffle-bag",
+    "version": "1.0.0",
+    "description": "Controlled randomness for drawing items from a list, one at a time, with no repeats until the bag is empty.",
+    "type": "module",
+    "author": "Cícero Mello",
+    "license": "MIT",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "build": "tsup",
+        "test": "bun test",
+        "demo": "bun run ./scripts/demo.ts"
+    },
+    "devDependencies": {
+        "@types/bun": "latest",
+        "random-int-up-to": "^1.0.1",
+        "tsup": "^9.0.0",
+        "typescript": "^6"
+    },
+    "files": [
+        "dist",
+        "README.md",
+        "LICENSE"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/cicero-mello/shuffle-bag.git"
+    },
+    "bugs": {
+        "url": "https://github.com/cicero-mello/shuffle-bag/issues"
+    },
+    "keywords": [
+        "shuffle-bag",
+        "marble-bag",
+        "shuffle",
+        "random",
+        "randomness",
+        "controlled-randomness",
+        "without-replacement",
+        "sampling-without-replacement",
+        "no-repeat",
+        "bag-randomizer",
+        "random-bag",
+        "random-item",
+        "random-picker",
+        "loot",
+        "loot-table",
+        "gamedev",
+        "game",
+        "typescript"
+    ]
+}

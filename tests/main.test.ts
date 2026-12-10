@@ -1,6 +1,6 @@
 import { randomIntUpTo } from "random-int-up-to"
 import { expect, test } from "bun:test"
-import { shuffleBagOf } from "../src"
+import { shuffleBagOf } from "../dist"
 
 const runDraws = <T>(shuffleBag: { draw: () => T }, times: number) => (
     Array.from({ length: times }, () => shuffleBag.draw())

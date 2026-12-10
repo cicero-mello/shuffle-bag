@@ -3,6 +3,9 @@ import type { RandomIntGenerator, ShuffleBag } from "./types"
 import { describeType } from "./describe-type"
 import { EmptyBagError } from "./errors"
 
+export * from "./errors"
+export * from "./types"
+
 const validateItems = (
     items: unknown
 ) => {
