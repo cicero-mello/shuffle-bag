@@ -1,6 +1,6 @@
 {
     "name": "shuffle-bag",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Controlled randomness for drawing items from a list, one at a time, with no repeats until the bag is empty.",
     "type": "module",
     "author": "Cícero Mello",
